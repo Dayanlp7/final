@@ -1,0 +1,243 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(135deg, #d4f1f4 0%, #a3e4d7 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.contenedor-principal {
+    max-width: 1400px;
+    margin: 0 auto;
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 30px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    backdrop-filter: blur(2px);
+}
+
+.header {
+    background: #006d5b;
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+    border-bottom: 5px solid #ffc857;
+}
+
+.header h1 {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.grid-tres-columnas {
+    display: grid;
+    grid-template-columns: 220px 1fr 260px;
+    gap: 0;
+    min-height: 500px;
+}
+
+.menu-lateral, .publicidad {
+    background: #e8f5e9;
+    padding: 25px 15px;
+    border-right: 1px solid #b2dfdb;
+}
+
+.publicidad {
+    border-right: none;
+    border-left: 1px solid #b2dfdb;
+}
+
+.menu-titulo, .publicidad-titulo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-align: center;
+    color: #004d40;
+    margin-bottom: 30px;
+    border-bottom: 3px solid #00bfa5;
+    display: inline-block;
+    width: 100%;
+    padding-bottom: 8px;
+}
+
+.menu-opciones {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.menu-btn {
+    background: #ffffff;
+    border: none;
+    padding: 14px 10px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #00695c;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-align: center;
+    text-decoration: none;
+    display: block;
+}
+
+.menu-btn:hover {
+    background: #00bfa5;
+    color: white;
+    transform: scale(1.02);
+}
+
+.menu-btn.active {
+    background: #00796b;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0,121,107,0.4);
+}
+
+.contenido-central {
+    background: #ffffffcc;
+    backdrop-filter: blur(2px);
+    padding: 30px;
+}
+
+/* Carrusel */
+.carousel-item img {
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.carousel-caption {
+    background: rgba(0,77,64,0.7);
+    border-radius: 20px;
+    padding: 10px;
+}
+
+/* Perfil - Letra D con cuadros */
+.perfil-titulo {
+    text-align: center;
+    color: #004d40;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.letra-destacada {
+    font-size: 3rem;
+    background: #00bfa5;
+    display: inline-block;
+    width: 70px;
+    border-radius: 20px;
+    color: white;
+}
+
+.grilla-letra-d {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    max-width: 280px;
+    margin: 30px auto;
+    justify-items: center;
+    align-items: center;
+}
+
+.celda-d {
+    background: #d9e2e0;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 12px;
+    transition: all 0.2s;
+    box-shadow: inset 0 0 0 1px rgba(0,0,0,0.05);
+}
+
+.celda-d.activa {
+    background: #00796b;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.celda-d.activa:hover {
+    background: #00bfa5;
+    transform: scale(1.02);
+}
+
+.perfil-texto {
+    text-align: center;
+    font-style: italic;
+    color: #00695c;
+    font-weight: 500;
+    margin-top: 20px;
+}
+
+/* Avatar animado */
+.avatar-disenador {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.avatar-circulo {
+    width: 140px;
+    height: 140px;
+    background: #b2dfdb;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    border: 4px solid #ffc857;
+    animation: float 3s infinite ease-in-out;
+}
+
+.avatar-icono {
+    font-size: 5rem;
+}
+
+.avatar-disenador p {
+    font-size: 0.9rem;
+    color: #004d40;
+}
+
+.avatar-disenador small {
+    color: #00695c;
+    font-weight: bold;
+}
+
+.footer {
+    background: #004d40;
+    color: #e0f2f1;
+    text-align: center;
+    padding: 18px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border-top: 3px solid #ffc857;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px);}
+    50% { transform: translateY(-8px);}
+    100% { transform: translateY(0px);}
+}
+
+
+@media (max-width: 900px) {
+    .grid-tres-columnas {
+        grid-template-columns: 1fr;
+    }
+    .menu-lateral, .publicidad {
+        border: none;
+        border-bottom: 1px solid #b2dfdb;
+    }
+    .grilla-letra-d {
+        max-width: 240px;
+        gap: 8px;
+    }
+    .carousel-item img {
+        height: 250px;
+    }
+}
